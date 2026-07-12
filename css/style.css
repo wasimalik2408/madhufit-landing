@@ -901,13 +901,6 @@ p{
 
 }
 
-/* =================================
-   AYURVEDA APPLICATION SECTION
-================================= */
-
-/* =================================
-   AYURVEDA APPLICATION SECTION
-================================= */
 
 
 .application-header{
@@ -996,6 +989,307 @@ p{
 
 
 
+/*=================================
+    PRODUCTS
+=================================*/
+
+.products-top{
+
+    display:flex;
+    justify-content:space-between;
+    gap:60px;
+    margin-bottom:50px;
+
+}
+
+
+.products-note{
+
+    max-width:280px;
+
+}
+
+
+.products-list{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    border:1px solid var(--border);
+
+}
+
+
+.product{
+
+    padding:24px;
+
+}
+
+
+.product:first-child{
+
+    border-right:1px solid var(--border);
+
+}
+
+
+.product img{
+
+    margin-bottom:24px;
+
+}
+
+
+.product-type{
+
+    display:block;
+    margin-bottom:10px;
+    font-size:12px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+
+}
+
+
+.product h3{
+
+    margin-bottom:15px;
+
+}
+
+
+.product p{
+
+    margin-bottom:18px;
+
+}
+
+
+.product a{
+
+    color:var(--primary);
+}
+
+
+/*=================================
+    ABOUT CLINIC
+=================================*/
+
+.about-clinic-grid{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+
+}
+
+
+.about-clinic-content{
+
+    padding:70px;
+
+}
+
+
+.about-clinic-image img{
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+}
+
+
+.clinic-stats{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    margin:45px 0;
+
+    border-top:1px solid var(--border);
+
+}
+
+
+.stat{
+
+    padding:30px 0;
+
+}
+
+
+.stat:not(:last-child){
+
+    border-right:1px solid var(--border);
+
+}
+
+
+.stat h3{
+
+    margin-bottom:8px;
+
+}
+
+
+.stat span{
+
+    display:block;
+
+    font-size:12px;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+}
+
+
+.clinic-link{
+
+    color:var(--primary);
+
+    font-weight:500;
+
+}
+
+/*=================================
+    CONSULTATION
+=================================*/
+
+.consultation{
+
+    background:var(--primary);
+    color:#fff;
+
+}
+
+
+.consultation .section-title,
+.consultation h3{
+
+    color:#fff;
+
+}
+
+
+.consultation p{
+
+    color:rgba(255,255,255,.75);
+
+}
+
+
+.consultation-grid{
+
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:80px;
+
+}
+
+
+.consultation-content{
+
+    max-width:560px;
+
+}
+
+
+.consultation-btn{
+
+    margin-top:35px;
+
+    background:#f3efe5;
+    color:var(--heading);
+
+}
+
+
+.consultation-features{
+
+    display:grid;
+
+}
+
+
+.feature{
+
+    padding:28px 0;
+
+    border-top:1px solid rgba(255,255,255,.15);
+
+}
+
+
+.feature h3{
+
+    margin-bottom:10px;
+
+}
+
+
+.info-grid{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:0;
+
+}
+
+.info-card{
+
+    border-radius:0;
+    padding:40px;
+    min-height:260px;
+
+}
+
+.info-grid .card{
+
+    border-right:none;
+    border-bottom:none;
+    background: lab(96.5939 -0.359416 4.5732);
+
+}
+
+.info-grid .card:nth-child(2n){
+
+    border-right:1px solid var(--border);
+
+}
+
+.info-grid .card:nth-last-child(-n+2){
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.icon{
+
+    font-size:24px;
+    color:var(--primary);
+    margin-bottom:22px;
+
+}
+
+.info-card h3{
+
+    margin-bottom:14px;
+
+}
+
+.info-card a{
+
+    display:block;
+    margin-top:10px;
+
+    color:var(--primary);
+    text-decoration:underline;
+
+}
+
 
 @media(max-width:992px){
 
@@ -1015,34 +1309,6 @@ p{
 
 }
 
-
-
-@media(max-width:768px){
-
-
-    .application-grid{
-
-        grid-template-columns:1fr;
-
-    }
-
-
-    .application-card{
-
-        border-right:none;
-
-        border-bottom:1px solid var(--border);
-
-    }
-
-
-    .application-card:last-child{
-
-        border-bottom:none;
-
-    }
-
-}
 
 @media(max-width:600px){
 
@@ -1136,5 +1402,77 @@ p{
 
     }
 
+    .application-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .application-card{
+
+        border-right:none;
+
+        border-bottom:1px solid var(--border);
+
+    }
+
+
+    .application-card:last-child{
+
+        border-bottom:none;
+
+    }
+
+}
+
+
+@media(max-width:992px){
+
+    .about-clinic-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .about-clinic-content{
+
+        padding:50px 0 0;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .clinic-stats{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stat{
+
+        border-right:none !important;
+        border-bottom:1px solid var(--border);
+
+    }
+
+    .stat:last-child{
+
+        border-bottom:none;
+
+    }
+
+}
+
+@media(max-width:992px){
+
+    .consultation-grid{
+
+        grid-template-columns:1fr;
+        gap:50px;
+
+    }
 
 }
