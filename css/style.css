@@ -420,9 +420,6 @@ p{
 
 .logo img{
 
-    width:38px;
-
-    height:38px;
 
     object-fit:contain;
 
@@ -804,7 +801,7 @@ p{
 
     font-family:"Cormorant Garamond",serif;
 
-    font-size:19px;
+    font-size:16px;
 
 }
 
@@ -1015,6 +1012,8 @@ p{
     display:grid;
     grid-template-columns:repeat(2,1fr);
     border:1px solid var(--border);
+    max-width: 900px;
+    margin: auto;
 
 }
 
