@@ -883,29 +883,6 @@ p{
 ================================= */
 
 
-@media(max-width:992px){
-
-
-    .about-grid{
-
-        grid-template-columns:1fr;
-
-        gap:50px;
-
-    }
-
-
-    .property-item{
-
-        grid-template-columns:1fr;
-
-        gap:8px;
-
-    }
-
-
-}
-
 
 
 .application-header{
@@ -1640,84 +1617,47 @@ p{
     width:100%;
 
 }
+/* =========================
+   Tablet (992px)
+========================= */
+@media (max-width: 992px) {
 
-@media(max-width:992px){
-
-    .download-grid{
-
-        grid-template-columns:1fr;
-        gap:50px;
-
+    .download-grid,
+    .panchakarma-grid,
+    .hero-wrapper,
+    .about-clinic-grid,
+    .consultation-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
     }
 
-}
-
-@media(max-width:992px){
-
-    .panchakarma-grid{
-
-        grid-template-columns:1fr;
-
-        gap:50px;
-
+    .application-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-}
-
-@media(max-width:768px){
-
-    .therapy-grid{
-
-        grid-template-columns:1fr;
-
+    .application-card:nth-child(2) {
+        border-right: none;
     }
 
-    .therapy-item:nth-child(odd){
-
-        border-right:none;
-
+    .hero-title {
+        font-size: 55px;
     }
 
-}
-
-@media(max-width:992px){
-
-
-    .application-grid{
-
-        grid-template-columns:repeat(2,1fr);
-
+    .hero-content {
+        max-width: 100%;
     }
 
-
-    .application-card:nth-child(2){
-
-        border-right:none;
-
+    .about-clinic-content {
+        padding: 50px 0 0;
     }
 
-}
-
-
-@media(max-width:600px){
-
-
-    .benefits-grid{
-
-        grid-template-columns:1fr;
-
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
     }
 
+    
 
-}
-
-
-
-
-@media(max-width:992px){
-
-
-    .hero-wrapper{
+    .about-grid{
 
         grid-template-columns:1fr;
 
@@ -1726,180 +1666,105 @@ p{
     }
 
 
-    .hero-title{
-
-        font-size:55px;
-
-    }
-
-
-    .hero-content{
-
-        max-width:100%;
-
-    }
-
-
-}
-
-
-
-@media(max-width:768px){
-
-
-    .header-container{
-
-        flex-direction:column;
-
-        gap:20px;
-
-    }
-
-
-    .nav{
-
-        gap:20px;
-
-        flex-wrap:wrap;
-
-        justify-content:center;
-
-    }
-
-
-    .hero{
-
-        padding-top:50px;
-
-    }
-
-
-    .hero-title{
-
-        font-size:42px;
-
-    }
-
-
-    .hero-actions{
-
-        flex-direction:column;
-
-        align-items:flex-start;
-
-        width:100%;
-
-    }
-
-    .application-grid{
+    .property-item{
 
         grid-template-columns:1fr;
 
-    }
-
-
-    .application-card{
-
-        border-right:none;
-
-        border-bottom:1px solid var(--border);
+        gap:8px;
 
     }
-
-
-    .application-card:last-child{
-
-        border-bottom:none;
-
-    }
-
 }
 
+/* =========================
+   Mobile (768px)
+========================= */
+@media (max-width: 768px) {
 
-@media(max-width:992px){
-
-    .about-clinic-grid{
-
-        grid-template-columns:1fr;
-
+    .therapy-grid {
+        grid-template-columns: 1fr;
     }
 
-    .about-clinic-content{
-
-        padding:50px 0 0;
-
+    .therapy-item:nth-child(odd) {
+        border-right: none;
     }
 
-}
-
-@media(max-width:768px){
-
-    .clinic-stats{
-
-        grid-template-columns:1fr;
-
+    .header-container {
+        flex-direction: column;
+        gap: 20px;
     }
 
-    .stat{
-
-        border-right:none !important;
-        border-bottom:1px solid var(--border);
-
+    .nav {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    .stat:last-child{
-
-        border-bottom:none;
-
+    .hero {
+        padding-top: 50px;
     }
 
-}
-
-@media(max-width:992px){
-
-    .consultation-grid{
-
-        grid-template-columns:1fr;
-        gap:50px;
-
+    .hero-title {
+        font-size: 42px;
     }
 
-}
-
-@media(max-width:992px){
-
-    .footer-grid{
-
-        grid-template-columns:1fr 1fr;
-
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
     }
 
-}
-
-
-@media(max-width:768px){
-
-    .footer-grid{
-
-        grid-template-columns:1fr;
-
+    .application-grid {
+        grid-template-columns: 1fr;
     }
 
-    .footer-bottom .container{
-
-        flex-direction:column;
-
+    .application-card {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
     }
-    .products-top{
+
+    .application-card:last-child {
+        border-bottom: none;
+    }
+
+    .clinic-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .stat {
+        border-right: none !important;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .stat:last-child {
+        border-bottom: none;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom .container {
         flex-direction: column;
     }
-.info-grid {
-    grid-template-columns: auto;
-    gap: 0;
+
+    .products-top {
+        flex-direction: column;
+    }
+
+    .info-grid,
+    .products-list {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
 }
-.products-list{
-    grid-template-columns: auto;
-    gap: 0;
-}
+
+/* =========================
+   Small Mobile (600px)
+========================= */
+@media (max-width: 600px) {
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
 
 }
