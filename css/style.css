@@ -66,7 +66,11 @@ h2,
 h3,
 h4,
 h5 {
-    font-family: "Cormorant Garamond", serif;
+     font-family: "Merriweather", serif;
+
+}
+.text-center {
+    text-align: center;
 }
 .bg {
     background-color: var(--bg);
@@ -482,6 +486,7 @@ h2 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     margin: 45px 0;
+    gap: 15px;
 }
 .stat {
     padding: 30px 0;
@@ -495,6 +500,16 @@ h2 {
 }
 .clinic-link {
     color: var(--primary);
+}
+.note {
+   padding: 20px;
+   border-radius: 12px;
+   font-size: 15px;
+   margin-top: 30px;
+   background-color: #002c2b4f;
+}
+.note p{
+    color: #ffffffeb !important;
 }
 .consultation .section-title,
 .consultation h3 {
@@ -631,6 +646,96 @@ h2 {
 .therapy-item:nth-child(odd) {
     border-right: 1px solid rgba(255, 255, 255, 0.12);
 }
+
+.article-meta{
+    max-width:900px;
+    margin:80px auto;
+    border-top:2px solid #222;
+    padding-top:30px;
+}
+
+
+.author-box,
+.review-box{
+    display:inline-block;
+    width:48%;
+    vertical-align:top;
+    padding:25px;
+    border-right:1px solid #ddd;
+}
+
+
+.article-meta h3{
+    /* font-size:14px;
+    text-transform:uppercase; */
+    letter-spacing:1px;
+    margin-bottom:5px;
+}
+
+
+.article-meta p{
+    color:#555;
+    line-height:1.7;
+    font-size:15px;
+}
+
+
+.references{
+    margin-top:40px;
+    border-top:2px solid #333;
+    padding-top:30px;
+}
+
+
+.references h4{
+    font-size:28px;
+}
+
+
+.reference-item{
+    padding:18px 0;
+    border-bottom:1px solid #eee;
+}
+
+
+.reference-item a{
+    color:#6E4B2A;
+    font-weight:600;
+    text-decoration:none;
+}
+
+
+@media(max-width:768px){
+
+.author-box,
+.review-box{
+    width:100%;
+    border-right:none;
+    border-bottom:1px solid #ddd;
+}
+
+}
+
+.marquee-container {
+  overflow: hidden;
+  white-space: nowrap;
+  display: flex;
+  width: 100%;
+}
+
+.marquee-text {
+  animation: scroll-marquee 15s linear infinite;
+}
+
+@keyframes scroll-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
 .footer-top {
     padding: 24px 0;
     border-bottom: 1px solid var(--border);
